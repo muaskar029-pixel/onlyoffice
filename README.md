@@ -12,7 +12,7 @@
 
 | Meta           | Description                                                                                     |     
 | -------------- | ----------------------------------------------------------------------------------------------- | 
-| Architecture   | [x86_64](https://archlinux.org/packages/?arch=x86_64 "Browse packages for x86_64 architecture") |     
+| Architecture   | x86_64 |     
 | Repository     | base                                                                                            |     
 | Upstream       | https://www.onlyoffice.com/                                                                       |     
 | License(s)     |                                                                                                 |     
