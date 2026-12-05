@@ -6,22 +6,22 @@
 
 > ONLYOFFICE is a free and open-source office productivity suite available directly in Radova Linux. Built with C++, Qt, and an HTML5 Canvas rendering engine, it provides document, spreadsheet, presentation, and PDF editors, fillable forms, plugin support, and native OOXML compatibility (DOCX, XLSX, PPTX) with optional integration for cloud platforms like Nextcloud, ownCloud, Seafile, and ONLYOFFICE DocSpace.
 
-[!See Documentation]( https://packer.radova/package-name )
+[!See Documentation]( https://packer.radova/onlyoffice )
 
 # Metadata
 
-| Meta           | Description                                                                                     |     |
-| -------------- | ----------------------------------------------------------------------------------------------- | --- |
-| Architecture   | [x86_64](https://archlinux.org/packages/?arch=x86_64 "Browse packages for x86_64 architecture") |     |
-| Repository     | base                                                                                            |     |
-| Upstream       | https://www.onlyoffice.com/                                                                     |     |
-| License(s)     | AGPL-3.0-only                                                                                   |     |
-| Maintainers    | Al Muhdil Karim, Kautsar                                                                        |     |
-| Package Size   |                                                                                                 |     |
-| Installed Sise |                                                                                                 |     |
-| Last Buid      |                                                                                                 |     |
-| Signature Date |                                                                                                 |     |
-| Last Updated   |                                                                                                 |     |
+| Meta           | Description                                                                                     |     
+| -------------- | ----------------------------------------------------------------------------------------------- | 
+| Architecture   | [x86_64](https://archlinux.org/packages/?arch=x86_64 "Browse packages for x86_64 architecture") |     
+| Repository     | base                                                                                            |     
+| Upstream       | https://www.onlyoffice.com/                                                                       |     
+| License(s)     |                                                                                                 |     
+| Maintainers    | Al Muhdil Karim, Kautsar                                                                        |     
+| Package Size   |                                                                                                 |     
+| Installed Sise |                                                                                                 |     
+| Last Buid      |                                                                                                 |     
+| Signature Date |                                                                                                 |     
+| Last Updated   |                                                                                                 |     
  
 
 | Dependencies          | Make Dependencies | Optional Dependencies | Check Dependencies | Required By |
